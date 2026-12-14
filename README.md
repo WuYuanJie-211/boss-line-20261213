@@ -6,6 +6,10 @@
 
 A one-line entry for the make.fun bounty "One Line to Your Boss You'd Never Send".
 
+## Entry
+
+> I mute my mic on Zoom so you don't hear me updating my resume in real time.
+
 ## Run
 
 ```sh

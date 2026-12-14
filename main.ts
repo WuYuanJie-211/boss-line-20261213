@@ -2,7 +2,7 @@ import { chmodSync, mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const entry =
-  "While you call us a family, I'm wondering which cousin gets laid off next quarter.";
+  "I mute my mic on Zoom so you don't hear me updating my resume in real time.";
 
 const byteLength = Buffer.byteLength(entry, "utf8");
 if (byteLength < 1 || byteLength > 200 || /[\r\n]/.test(entry)) {
